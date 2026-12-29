@@ -2,6 +2,14 @@
 
 A bold Full Site Editing (block) theme for home-service businesses: plumbers, HVAC technicians and electricians.
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Theme preview render from the theme templates, patterns and styles. Photo placeholders stand in for the demo images, which are not included in this repository.
+
 ## Design
 
 - Deep navy (`#0b2a4a`) + energetic ember orange (`#f97316`)
